@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Enum uuid="847d92ac-b1e4-4750-a694-9277dd29c7d6">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.СтатусыНаправленияДеятельности" category="Ref">
+				<xr:TypeId>7fe63abe-d441-4df3-b73b-43bbda75e490</xr:TypeId>
+				<xr:ValueId>cf466558-4d07-45c9-a897-1582a395a309</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.СтатусыНаправленияДеятельности" category="Manager">
+				<xr:TypeId>96fb53fb-4bdd-4378-8034-bd936270af93</xr:TypeId>
+				<xr:ValueId>d4be05d3-ee92-444b-acd0-5dc9be8c02b9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.СтатусыНаправленияДеятельности" category="List">
+				<xr:TypeId>0cc33213-3a99-45d2-b231-17091ea43341</xr:TypeId>
+				<xr:ValueId>4b2770ad-f9a8-416a-8751-6979be584f0e</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СтатусыНаправленияДеятельности</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>978f5055-31b2-4ec9-81a9-84d7e7ab1cb3</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="f010b361-08f8-4261-a00f-0504e10b9618">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>Используется</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>735deb3e-1b19-428b-afa9-825a0cc860b7</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>
