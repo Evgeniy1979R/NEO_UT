@@ -2,7 +2,7 @@
 <extension id="BatchMarking_UPD970">
 	<name>Коды маркировки — партионный учет</name>
 	<version>1.16</version>
-	<moduleVersion>4.84.0</moduleVersion>
+	<moduleVersion>4.85.3</moduleVersion>
 	<compulsory>false</compulsory>
 	<interface>true</interface>
 	<usage>true</usage>
