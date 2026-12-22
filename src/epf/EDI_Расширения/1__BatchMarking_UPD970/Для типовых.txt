@@ -8,7 +8,7 @@
 	</ApplicationTypes>
 	<Nets/>
 	<version>1.16</version>
-	<moduleVersion>4.84.0</moduleVersion>
+	<moduleVersion>4.85.3</moduleVersion>
 	<compulsory>false</compulsory>
 	<interface>true</interface>
 	<description>Расширение позволяет передавать коды партионного учета в сообщениях INVOIC и COINVOIC. Предназначено для систем, в которых данные по партиям хранятся в таблицах документов 1С.
