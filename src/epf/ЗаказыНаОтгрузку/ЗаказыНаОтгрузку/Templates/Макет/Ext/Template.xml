@@ -10,7 +10,7 @@
 		</languageInfo>
 	</languageSettings>
 	<columns>
-		<size>14</size>
+		<size>15</size>
 		<columnsItem>
 			<index>0</index>
 			<column>
@@ -41,6 +41,12 @@
 				<formatIndex>5</formatIndex>
 			</column>
 		</columnsItem>
+		<columnsItem>
+			<index>11</index>
+			<column>
+				<formatIndex>6</formatIndex>
+			</column>
+		</columnsItem>
 	</columns>
 	<columns>
 		<id>a8135cc7-9e5e-48ae-8c6d-6f70de55264a</id>
@@ -54,19 +60,19 @@
 		<columnsItem>
 			<index>1</index>
 			<column>
-				<formatIndex>6</formatIndex>
+				<formatIndex>7</formatIndex>
 			</column>
 		</columnsItem>
 		<columnsItem>
 			<index>2</index>
 			<column>
-				<formatIndex>7</formatIndex>
+				<formatIndex>8</formatIndex>
 			</column>
 		</columnsItem>
 		<columnsItem>
 			<index>12</index>
 			<column>
-				<formatIndex>8</formatIndex>
+				<formatIndex>9</formatIndex>
 			</column>
 		</columnsItem>
 	</columns>
@@ -82,25 +88,25 @@
 		<columnsItem>
 			<index>1</index>
 			<column>
-				<formatIndex>9</formatIndex>
+				<formatIndex>10</formatIndex>
 			</column>
 		</columnsItem>
 		<columnsItem>
 			<index>2</index>
 			<column>
-				<formatIndex>10</formatIndex>
+				<formatIndex>11</formatIndex>
 			</column>
 		</columnsItem>
 		<columnsItem>
 			<index>3</index>
 			<column>
-				<formatIndex>11</formatIndex>
+				<formatIndex>12</formatIndex>
 			</column>
 		</columnsItem>
 		<columnsItem>
 			<index>4</index>
 			<column>
-				<formatIndex>12</formatIndex>
+				<formatIndex>13</formatIndex>
 			</column>
 		</columnsItem>
 		<columnsItem>
@@ -112,19 +118,19 @@
 		<columnsItem>
 			<index>6</index>
 			<column>
-				<formatIndex>13</formatIndex>
+				<formatIndex>14</formatIndex>
 			</column>
 		</columnsItem>
 		<columnsItem>
 			<index>10</index>
 			<column>
-				<formatIndex>14</formatIndex>
+				<formatIndex>15</formatIndex>
 			</column>
 		</columnsItem>
 		<columnsItem>
 			<index>11</index>
 			<column>
-				<formatIndex>15</formatIndex>
+				<formatIndex>16</formatIndex>
 			</column>
 		</columnsItem>
 	</columns>
@@ -134,53 +140,105 @@
 		<columnsItem>
 			<index>0</index>
 			<column>
-				<formatIndex>16</formatIndex>
+				<formatIndex>17</formatIndex>
 			</column>
 		</columnsItem>
 		<columnsItem>
 			<index>1</index>
 			<column>
-				<formatIndex>17</formatIndex>
+				<formatIndex>18</formatIndex>
 			</column>
 		</columnsItem>
 	</columns>
 	<columns>
 		<id>8fbccd15-ae8e-4412-b2e6-d61d988a6b65</id>
-		<size>9</size>
+		<size>10</size>
 		<columnsItem>
 			<index>0</index>
-			<column>
-				<formatIndex>18</formatIndex>
-			</column>
-		</columnsItem>
-		<columnsItem>
-			<index>1</index>
 			<column>
 				<formatIndex>19</formatIndex>
 			</column>
 		</columnsItem>
 		<columnsItem>
-			<index>2</index>
+			<index>1</index>
 			<column>
 				<formatIndex>20</formatIndex>
 			</column>
 		</columnsItem>
 		<columnsItem>
-			<index>3</index>
+			<index>2</index>
 			<column>
 				<formatIndex>21</formatIndex>
 			</column>
 		</columnsItem>
 		<columnsItem>
-			<index>4</index>
+			<index>3</index>
 			<column>
 				<formatIndex>22</formatIndex>
 			</column>
 		</columnsItem>
 		<columnsItem>
-			<index>5</index>
+			<index>4</index>
 			<column>
 				<formatIndex>23</formatIndex>
+			</column>
+		</columnsItem>
+		<columnsItem>
+			<index>5</index>
+			<column>
+				<formatIndex>24</formatIndex>
+			</column>
+		</columnsItem>
+		<columnsItem>
+			<index>9</index>
+			<column>
+				<formatIndex>25</formatIndex>
+			</column>
+		</columnsItem>
+	</columns>
+	<columns>
+		<id>87c7bf55-d87f-424a-a8a9-31cb28ebd471</id>
+		<size>10</size>
+		<columnsItem>
+			<index>0</index>
+			<column>
+				<formatIndex>19</formatIndex>
+			</column>
+		</columnsItem>
+		<columnsItem>
+			<index>1</index>
+			<column>
+				<formatIndex>20</formatIndex>
+			</column>
+		</columnsItem>
+		<columnsItem>
+			<index>2</index>
+			<column>
+				<formatIndex>21</formatIndex>
+			</column>
+		</columnsItem>
+		<columnsItem>
+			<index>3</index>
+			<column>
+				<formatIndex>22</formatIndex>
+			</column>
+		</columnsItem>
+		<columnsItem>
+			<index>4</index>
+			<column>
+				<formatIndex>23</formatIndex>
+			</column>
+		</columnsItem>
+		<columnsItem>
+			<index>5</index>
+			<column>
+				<formatIndex>24</formatIndex>
+			</column>
+		</columnsItem>
+		<columnsItem>
+			<index>9</index>
+			<column>
+				<formatIndex>26</formatIndex>
 			</column>
 		</columnsItem>
 	</columns>
@@ -196,7 +254,7 @@
 			</c>
 			<c>
 				<c>
-					<f>24</f>
+					<f>27</f>
 					<parameter>ПредставлениеДокумента</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
@@ -275,7 +333,7 @@
 			<columnsID>a8135cc7-9e5e-48ae-8c6d-6f70de55264a</columnsID>
 			<c>
 				<c>
-					<f>25</f>
+					<f>28</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -287,14 +345,14 @@
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<parameter>Покупатель</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>27</f>
+					<f>30</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -312,7 +370,7 @@
 			<columnsID>a8135cc7-9e5e-48ae-8c6d-6f70de55264a</columnsID>
 			<c>
 				<c>
-					<f>25</f>
+					<f>28</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -324,21 +382,21 @@
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<parameter>ИНН</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>28</f>
+					<f>31</f>
 					<tl/>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>28</f>
+					<f>31</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -357,7 +415,7 @@
 			<columnsID>a8135cc7-9e5e-48ae-8c6d-6f70de55264a</columnsID>
 			<c>
 				<c>
-					<f>25</f>
+					<f>28</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -369,14 +427,14 @@
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<parameter>ДатаОтгрузки</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>28</f>
+					<f>31</f>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
@@ -388,7 +446,7 @@
 			<columnsID>a8135cc7-9e5e-48ae-8c6d-6f70de55264a</columnsID>
 			<c>
 				<c>
-					<f>25</f>
+					<f>28</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -400,14 +458,14 @@
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<parameter>Комментарий</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>28</f>
+					<f>31</f>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
@@ -419,7 +477,7 @@
 			<columnsID>a8135cc7-9e5e-48ae-8c6d-6f70de55264a</columnsID>
 			<c>
 				<c>
-					<f>25</f>
+					<f>28</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -431,14 +489,14 @@
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<parameter>Адрес</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>28</f>
+					<f>31</f>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
@@ -450,7 +508,7 @@
 			<columnsID>a8135cc7-9e5e-48ae-8c6d-6f70de55264a</columnsID>
 			<c>
 				<c>
-					<f>25</f>
+					<f>28</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -462,14 +520,14 @@
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<parameter>ВремяДоставки</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>28</f>
+					<f>31</f>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
@@ -481,7 +539,7 @@
 			<columnsID>a8135cc7-9e5e-48ae-8c6d-6f70de55264a</columnsID>
 			<c>
 				<c>
-					<f>25</f>
+					<f>28</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -493,14 +551,14 @@
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<parameter>КонтактноеЛицо</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>28</f>
+					<f>31</f>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
@@ -576,7 +634,7 @@
 		<row>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -588,7 +646,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -600,7 +658,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -612,7 +670,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -624,7 +682,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -636,7 +694,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -648,7 +706,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -660,7 +718,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -672,7 +730,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -684,7 +742,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -696,14 +754,19 @@
 			</c>
 			<c>
 				<c>
-					<f>30</f>
+					<f>33</f>
 					<parameter>ТекстСрокГодности</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>30</f>
+					<f>34</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>33</f>
 					<parameter>ТекстСтатус</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
@@ -715,84 +778,89 @@
 		<row>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<parameter>Код</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<parameter>Номенклатура</parameter>
 					<detailParameter>НоменклатураСсылка</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<parameter>СрокХранения</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>31</f>
+					<f>35</f>
 					<parameter>МассаШтуки</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>32</f>
+					<f>36</f>
 					<parameter>КоличествоВУпаковке</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>31</f>
+					<f>35</f>
 					<parameter>КоличествоШтук</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>33</f>
+					<f>37</f>
 					<parameter>КоличествоУпаковок</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>31</f>
+					<f>35</f>
 					<parameter>МассаНетто</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>31</f>
+					<f>35</f>
 					<parameter>МассаБрутто</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>31</f>
+					<f>35</f>
 					<parameter>КоличествоПалет</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>34</f>
+					<f>38</f>
 					<parameter>СрокГодности</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>34</f>
+					<f>39</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>38</f>
 					<parameter>Статус</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
@@ -804,7 +872,7 @@
 		<row>
 			<c>
 				<c>
-					<f>35</f>
+					<f>40</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -817,42 +885,42 @@
 			<c>
 				<i>2</i>
 				<c>
-					<f>36</f>
+					<f>41</f>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<i>5</i>
 				<c>
-					<f>37</f>
+					<f>42</f>
 					<parameter>КоличествоШтук</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>38</f>
+					<f>43</f>
 					<parameter>КоличествоУпаковок</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>37</f>
+					<f>42</f>
 					<parameter>МассаНетто</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>37</f>
+					<f>42</f>
 					<parameter>МассаБрутто</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>37</f>
+					<f>42</f>
 					<parameter>КоличествоПалет</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
@@ -862,7 +930,7 @@
 	<rowsItem>
 		<index>12</index>
 		<row>
-			<formatIndex>39</formatIndex>
+			<formatIndex>44</formatIndex>
 			<c>
 				<c>
 					<f>0</f>
@@ -931,7 +999,7 @@
 			<columnsID>91193d8b-3078-4fbc-b609-8bbe7f5cab64</columnsID>
 			<c>
 				<c>
-					<f>40</f>
+					<f>45</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -942,7 +1010,7 @@
 			</c>
 			<c>
 				<c>
-					<f>41</f>
+					<f>46</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -953,7 +1021,7 @@
 			</c>
 			<c>
 				<c>
-					<f>41</f>
+					<f>46</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -964,7 +1032,7 @@
 			</c>
 			<c>
 				<c>
-					<f>41</f>
+					<f>46</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -975,7 +1043,7 @@
 			</c>
 			<c>
 				<c>
-					<f>41</f>
+					<f>46</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -986,7 +1054,7 @@
 			</c>
 			<c>
 				<c>
-					<f>41</f>
+					<f>46</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -997,7 +1065,7 @@
 			</c>
 			<c>
 				<c>
-					<f>41</f>
+					<f>46</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1008,7 +1076,7 @@
 			</c>
 			<c>
 				<c>
-					<f>42</f>
+					<f>47</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1019,7 +1087,7 @@
 			</c>
 			<c>
 				<c>
-					<f>41</f>
+					<f>46</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1031,7 +1099,7 @@
 			<c>
 				<i>10</i>
 				<c>
-					<f>41</f>
+					<f>46</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1042,7 +1110,7 @@
 			</c>
 			<c>
 				<c>
-					<f>41</f>
+					<f>46</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1053,7 +1121,7 @@
 			</c>
 			<c>
 				<c>
-					<f>43</f>
+					<f>48</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1070,19 +1138,19 @@
 			<columnsID>91193d8b-3078-4fbc-b609-8bbe7f5cab64</columnsID>
 			<c>
 				<c>
-					<f>44</f>
+					<f>49</f>
 				</c>
 			</c>
 			<c>
 				<i>5</i>
 				<c>
-					<f>45</f>
+					<f>50</f>
 					<parameter>МассаБрутто</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>46</f>
+					<f>51</f>
 					<parameter>КоличествоПалет</parameter>
 				</c>
 			</c>
@@ -1094,72 +1162,72 @@
 			<columnsID>91193d8b-3078-4fbc-b609-8bbe7f5cab64</columnsID>
 			<c>
 				<c>
-					<f>47</f>
+					<f>52</f>
 					<parameter>НомерЗаказа</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<parameter>Покупатель</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<parameter>Адрес</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>48</f>
+					<f>53</f>
 					<parameter>ВремяДоставки</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>48</f>
+					<f>53</f>
 					<parameter>КонтактноеЛицо</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>49</f>
+					<f>54</f>
 					<parameter>МассаБрутто</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>49</f>
+					<f>54</f>
 					<parameter>КоличествоПалет</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>46</f>
+					<f>51</f>
 					<parameter>СпособДоставки</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>50</f>
+					<f>55</f>
 					<parameter>ДополнительнаяИнформацияПоДоставке</parameter>
 				</c>
 			</c>
 			<c>
 				<i>10</i>
 				<c>
-					<f>25</f>
+					<f>28</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>25</f>
+					<f>28</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>51</f>
+					<f>56</f>
 					<parameter>СуммаДокумента</parameter>
 				</c>
 			</c>
@@ -1235,7 +1303,7 @@
 		<row>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1247,7 +1315,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1259,7 +1327,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1271,7 +1339,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1283,7 +1351,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1295,7 +1363,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1307,7 +1375,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1319,7 +1387,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1331,7 +1399,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1343,7 +1411,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1355,7 +1423,7 @@
 			</c>
 			<c>
 				<c>
-					<f>52</f>
+					<f>34</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1372,77 +1440,77 @@
 		<row>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<parameter>Код</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<parameter>Номенклатура</parameter>
 					<detailParameter>НоменклатураСсылка</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<parameter>СрокХранения</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>31</f>
+					<f>35</f>
 					<parameter>МассаШтуки</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>32</f>
+					<f>36</f>
 					<parameter>КоличествоВУпаковке</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>31</f>
+					<f>35</f>
 					<parameter>КоличествоШтук</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>33</f>
+					<f>37</f>
 					<parameter>КоличествоУпаковок</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>31</f>
+					<f>35</f>
 					<parameter>МассаНетто</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>31</f>
+					<f>35</f>
 					<parameter>МассаБрутто</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>31</f>
+					<f>35</f>
 					<parameter>КоличествоПалет</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>48</f>
+					<f>53</f>
 					<parameter>ПорядокСортировки</parameter>
 				</c>
 			</c>
@@ -1453,7 +1521,7 @@
 		<row>
 			<c>
 				<c>
-					<f>53</f>
+					<f>57</f>
 					<parameter>Заказ</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
@@ -1466,7 +1534,7 @@
 			</c>
 			<c>
 				<c>
-					<f>54</f>
+					<f>58</f>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
@@ -1477,7 +1545,7 @@
 		<row>
 			<c>
 				<c>
-					<f>55</f>
+					<f>59</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1489,7 +1557,7 @@
 			</c>
 			<c>
 				<c>
-					<f>56</f>
+					<f>60</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1501,7 +1569,7 @@
 			</c>
 			<c>
 				<c>
-					<f>52</f>
+					<f>34</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1518,21 +1586,21 @@
 		<row>
 			<c>
 				<c>
-					<f>57</f>
+					<f>61</f>
 					<parameter>Код</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>58</f>
+					<f>62</f>
 					<parameter>Номенклатура</parameter>
 					<detailParameter>НоменклатураСсылка</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>59</f>
+					<f>63</f>
 					<parameter>Количество</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
@@ -1609,7 +1677,7 @@
 		<row>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1621,7 +1689,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1633,7 +1701,7 @@
 			</c>
 			<c>
 				<c>
-					<f>52</f>
+					<f>34</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1644,7 +1712,7 @@
 			</c>
 			<c>
 				<c>
-					<f>52</f>
+					<f>34</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1655,7 +1723,7 @@
 			</c>
 			<c>
 				<c>
-					<f>52</f>
+					<f>34</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1666,7 +1734,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1678,7 +1746,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1690,7 +1758,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1702,7 +1770,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1714,7 +1782,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1726,7 +1794,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1738,7 +1806,12 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1750,7 +1823,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1762,7 +1835,7 @@
 			</c>
 			<c>
 				<c>
-					<f>52</f>
+					<f>34</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1779,95 +1852,100 @@
 		<row>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<parameter>Код</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<parameter>Номенклатура</parameter>
 					<detailParameter>НоменклатураСсылка</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>59</f>
+					<f>63</f>
 					<parameter>ИДВСД</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>59</f>
+					<f>63</f>
 					<parameter>ДатаВыпуска</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>59</f>
+					<f>63</f>
 					<parameter>КонецСрокаГодности</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<parameter>СрокХранения</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>31</f>
+					<f>35</f>
 					<parameter>МассаШтуки</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>32</f>
+					<f>36</f>
 					<parameter>КоличествоВУпаковке</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>31</f>
+					<f>35</f>
 					<parameter>КоличествоШтук</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>33</f>
+					<f>37</f>
 					<parameter>КоличествоУпаковок</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>31</f>
+					<f>35</f>
 					<parameter>МассаНетто</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>31</f>
+					<f>64</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>35</f>
 					<parameter>МассаБрутто</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>31</f>
+					<f>35</f>
 					<parameter>КоличествоПалет</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>48</f>
+					<f>53</f>
 					<parameter>ПорядокСортировки</parameter>
 				</c>
 			</c>
@@ -1878,7 +1956,7 @@
 		<row>
 			<c>
 				<c>
-					<f>35</f>
+					<f>40</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1891,66 +1969,71 @@
 			<c>
 				<i>2</i>
 				<c>
-					<f>60</f>
+					<f>65</f>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>61</f>
+					<f>66</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>61</f>
+					<f>66</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>61</f>
+					<f>66</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>61</f>
+					<f>66</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>62</f>
+					<f>67</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>37</f>
+					<f>42</f>
 					<parameter>КоличествоШтук</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>38</f>
+					<f>43</f>
 					<parameter>КоличествоУпаковок</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>37</f>
+					<f>42</f>
 					<parameter>МассаНетто</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>37</f>
+					<f>67</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>42</f>
 					<parameter>МассаБрутто</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>37</f>
+					<f>42</f>
 					<parameter>КоличествоПалет</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
@@ -1960,7 +2043,7 @@
 	<rowsItem>
 		<index>41</index>
 		<row>
-			<formatIndex>39</formatIndex>
+			<formatIndex>44</formatIndex>
 			<c>
 				<c>
 					<f>0</f>
@@ -1975,32 +2058,32 @@
 			</c>
 			<c>
 				<c>
-					<f>63</f>
+					<f>68</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>64</f>
+					<f>69</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>64</f>
+					<f>69</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>64</f>
+					<f>69</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>64</f>
+					<f>69</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>64</f>
+					<f>69</f>
 				</c>
 			</c>
 			<c>
@@ -2021,16 +2104,16 @@
 		<index>51</index>
 		<row>
 			<columnsID>7dd5bc37-a2c5-4b93-97c0-0bcb96dde3ff</columnsID>
-			<formatIndex>65</formatIndex>
+			<formatIndex>70</formatIndex>
 			<c>
 				<c>
-					<f>65</f>
+					<f>70</f>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>66</f>
+					<f>71</f>
 					<parameter>ПредставлениеДокумента</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
@@ -2041,10 +2124,10 @@
 		<index>52</index>
 		<row>
 			<columnsID>7dd5bc37-a2c5-4b93-97c0-0bcb96dde3ff</columnsID>
-			<formatIndex>65</formatIndex>
+			<formatIndex>70</formatIndex>
 			<c>
 				<c>
-					<f>67</f>
+					<f>72</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2056,7 +2139,7 @@
 			</c>
 			<c>
 				<c>
-					<f>68</f>
+					<f>73</f>
 					<parameter>Покупатель</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
@@ -2067,10 +2150,10 @@
 		<index>53</index>
 		<row>
 			<columnsID>7dd5bc37-a2c5-4b93-97c0-0bcb96dde3ff</columnsID>
-			<formatIndex>65</formatIndex>
+			<formatIndex>70</formatIndex>
 			<c>
 				<c>
-					<f>67</f>
+					<f>72</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2082,7 +2165,7 @@
 			</c>
 			<c>
 				<c>
-					<f>68</f>
+					<f>73</f>
 					<parameter>ДатаОтгрузки</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
@@ -2093,10 +2176,10 @@
 		<index>54</index>
 		<row>
 			<columnsID>7dd5bc37-a2c5-4b93-97c0-0bcb96dde3ff</columnsID>
-			<formatIndex>65</formatIndex>
+			<formatIndex>70</formatIndex>
 			<c>
 				<c>
-					<f>67</f>
+					<f>72</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2108,7 +2191,7 @@
 			</c>
 			<c>
 				<c>
-					<f>68</f>
+					<f>73</f>
 					<parameter>Комментарий</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
@@ -2119,10 +2202,10 @@
 		<index>55</index>
 		<row>
 			<columnsID>7dd5bc37-a2c5-4b93-97c0-0bcb96dde3ff</columnsID>
-			<formatIndex>65</formatIndex>
+			<formatIndex>70</formatIndex>
 			<c>
 				<c>
-					<f>67</f>
+					<f>72</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2134,7 +2217,7 @@
 			</c>
 			<c>
 				<c>
-					<f>68</f>
+					<f>73</f>
 					<parameter>Адрес</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
@@ -2145,15 +2228,15 @@
 		<index>56</index>
 		<row>
 			<columnsID>7dd5bc37-a2c5-4b93-97c0-0bcb96dde3ff</columnsID>
-			<formatIndex>65</formatIndex>
+			<formatIndex>70</formatIndex>
 			<c>
 				<c>
-					<f>65</f>
+					<f>70</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>69</f>
+					<f>74</f>
 				</c>
 			</c>
 		</row>
@@ -2162,15 +2245,15 @@
 		<index>57</index>
 		<row>
 			<columnsID>8fbccd15-ae8e-4412-b2e6-d61d988a6b65</columnsID>
-			<formatIndex>65</formatIndex>
+			<formatIndex>70</formatIndex>
 			<c>
 				<c>
-					<f>70</f>
+					<f>75</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>71</f>
+					<f>76</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2182,7 +2265,7 @@
 			</c>
 			<c>
 				<c>
-					<f>72</f>
+					<f>77</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2193,7 +2276,7 @@
 			</c>
 			<c>
 				<c>
-					<f>72</f>
+					<f>77</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2205,7 +2288,7 @@
 			</c>
 			<c>
 				<c>
-					<f>72</f>
+					<f>77</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2217,7 +2300,7 @@
 			</c>
 			<c>
 				<c>
-					<f>73</f>
+					<f>78</f>
 					<parameter>ТекстСрокГодности</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
@@ -2228,40 +2311,40 @@
 		<index>58</index>
 		<row>
 			<columnsID>8fbccd15-ae8e-4412-b2e6-d61d988a6b65</columnsID>
-			<formatIndex>65</formatIndex>
+			<formatIndex>70</formatIndex>
 			<c>
 				<c>
-					<f>74</f>
+					<f>79</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>75</f>
+					<f>80</f>
 					<parameter>Номенклатура</parameter>
 					<detailParameter>НоменклатураСсылка</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>76</f>
+					<f>81</f>
 					<parameter>КоличествоВУпаковке</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>76</f>
+					<f>81</f>
 					<parameter>КоличествоУпаковок</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>77</f>
+					<f>82</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>78</f>
+					<f>83</f>
 					<parameter>СрокГодности</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
@@ -2272,20 +2355,20 @@
 		<index>59</index>
 		<row>
 			<columnsID>8fbccd15-ae8e-4412-b2e6-d61d988a6b65</columnsID>
-			<formatIndex>79</formatIndex>
+			<formatIndex>84</formatIndex>
 			<c>
 				<c>
-					<f>80</f>
+					<f>85</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>81</f>
+					<f>86</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>82</f>
+					<f>87</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2296,21 +2379,21 @@
 			</c>
 			<c>
 				<c>
-					<f>76</f>
+					<f>81</f>
 					<parameter>КоличествоУпаковок</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>83</f>
+					<f>88</f>
 					<parameter>КоличествоПалет</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>79</f>
+					<f>84</f>
 				</c>
 			</c>
 		</row>
@@ -2318,7 +2401,7 @@
 	<rowsItem>
 		<index>60</index>
 		<row>
-			<formatIndex>39</formatIndex>
+			<formatIndex>44</formatIndex>
 			<c>
 				<c>
 					<f>0</f>
@@ -2363,7 +2446,7 @@
 			<columnsID>91193d8b-3078-4fbc-b609-8bbe7f5cab64</columnsID>
 			<c>
 				<c>
-					<f>84</f>
+					<f>89</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2374,7 +2457,7 @@
 			</c>
 			<c>
 				<c>
-					<f>85</f>
+					<f>90</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2385,7 +2468,7 @@
 			</c>
 			<c>
 				<c>
-					<f>85</f>
+					<f>90</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2396,7 +2479,7 @@
 			</c>
 			<c>
 				<c>
-					<f>85</f>
+					<f>90</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2407,7 +2490,7 @@
 			</c>
 			<c>
 				<c>
-					<f>85</f>
+					<f>90</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2418,7 +2501,7 @@
 			</c>
 			<c>
 				<c>
-					<f>85</f>
+					<f>90</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2429,7 +2512,7 @@
 			</c>
 			<c>
 				<c>
-					<f>85</f>
+					<f>90</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2440,7 +2523,7 @@
 			</c>
 			<c>
 				<c>
-					<f>86</f>
+					<f>91</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2462,19 +2545,19 @@
 			<columnsID>91193d8b-3078-4fbc-b609-8bbe7f5cab64</columnsID>
 			<c>
 				<c>
-					<f>44</f>
+					<f>49</f>
 				</c>
 			</c>
 			<c>
 				<i>5</i>
 				<c>
-					<f>45</f>
+					<f>50</f>
 					<parameter>МассаБрутто</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>46</f>
+					<f>51</f>
 					<parameter>КоличествоПалет</parameter>
 				</c>
 			</c>
@@ -2486,49 +2569,49 @@
 			<columnsID>91193d8b-3078-4fbc-b609-8bbe7f5cab64</columnsID>
 			<c>
 				<c>
-					<f>47</f>
+					<f>52</f>
 					<parameter>НомерЗаказа</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<parameter>Покупатель</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<parameter>Адрес</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>48</f>
+					<f>53</f>
 					<parameter>ВремяДоставки</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>48</f>
+					<f>53</f>
 					<parameter>КонтактноеЛицо</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>49</f>
+					<f>54</f>
 					<parameter>МассаБрутто</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>49</f>
+					<f>54</f>
 					<parameter>КоличествоПалет</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>46</f>
+					<f>51</f>
 					<parameter>СпособДоставки</parameter>
 				</c>
 			</c>
@@ -2540,7 +2623,7 @@
 			<columnsID>91193d8b-3078-4fbc-b609-8bbe7f5cab64</columnsID>
 			<c>
 				<c>
-					<f>84</f>
+					<f>89</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2551,7 +2634,7 @@
 			</c>
 			<c>
 				<c>
-					<f>84</f>
+					<f>89</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2562,7 +2645,7 @@
 			</c>
 			<c>
 				<c>
-					<f>85</f>
+					<f>90</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2573,7 +2656,7 @@
 			</c>
 			<c>
 				<c>
-					<f>85</f>
+					<f>90</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2584,7 +2667,7 @@
 			</c>
 			<c>
 				<c>
-					<f>85</f>
+					<f>90</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2595,7 +2678,7 @@
 			</c>
 			<c>
 				<c>
-					<f>85</f>
+					<f>90</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2606,7 +2689,7 @@
 			</c>
 			<c>
 				<c>
-					<f>85</f>
+					<f>90</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2617,7 +2700,7 @@
 			</c>
 			<c>
 				<c>
-					<f>85</f>
+					<f>90</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2628,7 +2711,7 @@
 			</c>
 			<c>
 				<c>
-					<f>85</f>
+					<f>90</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2639,7 +2722,7 @@
 			</c>
 			<c>
 				<c>
-					<f>86</f>
+					<f>91</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2661,49 +2744,49 @@
 			<columnsID>91193d8b-3078-4fbc-b609-8bbe7f5cab64</columnsID>
 			<c>
 				<c>
-					<f>87</f>
+					<f>92</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>87</f>
+					<f>92</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>88</f>
+					<f>93</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>88</f>
+					<f>93</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>88</f>
+					<f>93</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>89</f>
+					<f>94</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>45</f>
+					<f>50</f>
 					<parameter>МассаБрутто</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>45</f>
+					<f>50</f>
 					<parameter>КоличествоУпаковок</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>46</f>
+					<f>51</f>
 					<parameter>КоличествоПалет</parameter>
 				</c>
 			</c>
@@ -2715,61 +2798,61 @@
 			<columnsID>91193d8b-3078-4fbc-b609-8bbe7f5cab64</columnsID>
 			<c>
 				<c>
-					<f>90</f>
+					<f>95</f>
 					<parameter>НомерРеализации</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>47</f>
+					<f>52</f>
 					<parameter>НомерЗаказа</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<parameter>Покупатель</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<parameter>Адрес</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>48</f>
+					<f>53</f>
 					<parameter>ВремяДоставки</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>48</f>
+					<f>53</f>
 					<parameter>КонтактноеЛицо</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>49</f>
+					<f>54</f>
 					<parameter>МассаБрутто</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>45</f>
+					<f>50</f>
 					<parameter>КоличествоУпаковок</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>49</f>
+					<f>54</f>
 					<parameter>КоличествоПалет</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>46</f>
+					<f>51</f>
 					<parameter>СпособДоставки</parameter>
 				</c>
 			</c>
@@ -2787,7 +2870,7 @@
 			</c>
 			<c>
 				<c>
-					<f>24</f>
+					<f>27</f>
 					<parameter>ПредставлениеДокумента</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
@@ -2866,7 +2949,7 @@
 			<columnsID>a8135cc7-9e5e-48ae-8c6d-6f70de55264a</columnsID>
 			<c>
 				<c>
-					<f>25</f>
+					<f>28</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2878,14 +2961,14 @@
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<parameter>Покупатель</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>27</f>
+					<f>30</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2903,7 +2986,7 @@
 			<columnsID>a8135cc7-9e5e-48ae-8c6d-6f70de55264a</columnsID>
 			<c>
 				<c>
-					<f>25</f>
+					<f>28</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2915,21 +2998,21 @@
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<parameter>ИНН</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>28</f>
+					<f>31</f>
 					<tl/>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>28</f>
+					<f>31</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2948,7 +3031,7 @@
 			<columnsID>a8135cc7-9e5e-48ae-8c6d-6f70de55264a</columnsID>
 			<c>
 				<c>
-					<f>25</f>
+					<f>28</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2960,14 +3043,14 @@
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<parameter>ДатаОтгрузки</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>28</f>
+					<f>31</f>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
@@ -2979,7 +3062,7 @@
 			<columnsID>a8135cc7-9e5e-48ae-8c6d-6f70de55264a</columnsID>
 			<c>
 				<c>
-					<f>25</f>
+					<f>28</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -2991,14 +3074,14 @@
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<parameter>Комментарий</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>28</f>
+					<f>31</f>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
@@ -3010,7 +3093,7 @@
 			<columnsID>a8135cc7-9e5e-48ae-8c6d-6f70de55264a</columnsID>
 			<c>
 				<c>
-					<f>25</f>
+					<f>28</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3022,14 +3105,14 @@
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<parameter>Адрес</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>28</f>
+					<f>31</f>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
@@ -3041,7 +3124,7 @@
 			<columnsID>a8135cc7-9e5e-48ae-8c6d-6f70de55264a</columnsID>
 			<c>
 				<c>
-					<f>25</f>
+					<f>28</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3053,14 +3136,14 @@
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<parameter>ВремяДоставки</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>28</f>
+					<f>31</f>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
@@ -3072,7 +3155,7 @@
 			<columnsID>a8135cc7-9e5e-48ae-8c6d-6f70de55264a</columnsID>
 			<c>
 				<c>
-					<f>25</f>
+					<f>28</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3084,14 +3167,14 @@
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<parameter>КонтактноеЛицо</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>28</f>
+					<f>31</f>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
@@ -3167,7 +3250,7 @@
 		<row>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3179,7 +3262,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3191,7 +3274,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3203,7 +3286,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3215,7 +3298,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3227,7 +3310,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3239,7 +3322,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3251,7 +3334,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3263,7 +3346,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3275,7 +3358,7 @@
 			</c>
 			<c>
 				<c>
-					<f>29</f>
+					<f>32</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3287,21 +3370,33 @@
 			</c>
 			<c>
 				<c>
-					<f>30</f>
+					<f>33</f>
 					<parameter>ТекстСрокГодности</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>30</f>
+					<f>96</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номер партии</v8:content>
+						</v8:item>
+					</tl>
+					<detailParameter>ЗаказПокупателя</detailParameter>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>33</f>
 					<parameter>ТекстСтатус</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>30</f>
+					<f>33</f>
 					<parameter>ТекстОСГ</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
@@ -3313,91 +3408,98 @@
 		<row>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<parameter>Код</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<parameter>Номенклатура</parameter>
 					<detailParameter>НоменклатураСсылка</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>26</f>
+					<f>29</f>
 					<parameter>СрокХранения</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>31</f>
+					<f>35</f>
 					<parameter>МассаШтуки</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>32</f>
+					<f>36</f>
 					<parameter>КоличествоВУпаковке</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>31</f>
+					<f>35</f>
 					<parameter>КоличествоШтук</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>33</f>
+					<f>37</f>
 					<parameter>КоличествоУпаковок</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>31</f>
+					<f>35</f>
 					<parameter>МассаНетто</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>31</f>
+					<f>35</f>
 					<parameter>МассаБрутто</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>31</f>
+					<f>35</f>
 					<parameter>КоличествоПалет</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>34</f>
+					<f>38</f>
 					<parameter>СрокГодности</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>34</f>
+					<f>38</f>
+					<parameter>НомерПартии</parameter>
+					<detailParameter>ЗаказПокупателя</detailParameter>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>38</f>
 					<parameter>Статус</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>91</f>
+					<f>97</f>
 					<parameter>ОСГ</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
@@ -3408,16 +3510,16 @@
 		<index>101</index>
 		<row>
 			<columnsID>7dd5bc37-a2c5-4b93-97c0-0bcb96dde3ff</columnsID>
-			<formatIndex>65</formatIndex>
+			<formatIndex>70</formatIndex>
 			<c>
 				<c>
-					<f>65</f>
+					<f>70</f>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>66</f>
+					<f>71</f>
 					<parameter>ПредставлениеДокумента</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
@@ -3428,10 +3530,10 @@
 		<index>102</index>
 		<row>
 			<columnsID>7dd5bc37-a2c5-4b93-97c0-0bcb96dde3ff</columnsID>
-			<formatIndex>65</formatIndex>
+			<formatIndex>70</formatIndex>
 			<c>
 				<c>
-					<f>67</f>
+					<f>72</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3443,7 +3545,7 @@
 			</c>
 			<c>
 				<c>
-					<f>68</f>
+					<f>73</f>
 					<parameter>Покупатель</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
@@ -3454,10 +3556,10 @@
 		<index>103</index>
 		<row>
 			<columnsID>7dd5bc37-a2c5-4b93-97c0-0bcb96dde3ff</columnsID>
-			<formatIndex>65</formatIndex>
+			<formatIndex>70</formatIndex>
 			<c>
 				<c>
-					<f>67</f>
+					<f>72</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3469,7 +3571,7 @@
 			</c>
 			<c>
 				<c>
-					<f>68</f>
+					<f>73</f>
 					<parameter>ДатаОтгрузки</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
@@ -3480,10 +3582,10 @@
 		<index>104</index>
 		<row>
 			<columnsID>7dd5bc37-a2c5-4b93-97c0-0bcb96dde3ff</columnsID>
-			<formatIndex>65</formatIndex>
+			<formatIndex>70</formatIndex>
 			<c>
 				<c>
-					<f>67</f>
+					<f>72</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3495,7 +3597,7 @@
 			</c>
 			<c>
 				<c>
-					<f>68</f>
+					<f>73</f>
 					<parameter>Комментарий</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
@@ -3506,10 +3608,10 @@
 		<index>105</index>
 		<row>
 			<columnsID>7dd5bc37-a2c5-4b93-97c0-0bcb96dde3ff</columnsID>
-			<formatIndex>65</formatIndex>
+			<formatIndex>70</formatIndex>
 			<c>
 				<c>
-					<f>67</f>
+					<f>72</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3521,7 +3623,7 @@
 			</c>
 			<c>
 				<c>
-					<f>68</f>
+					<f>73</f>
 					<parameter>Адрес</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
@@ -3532,24 +3634,7 @@
 		<index>106</index>
 		<row>
 			<columnsID>7dd5bc37-a2c5-4b93-97c0-0bcb96dde3ff</columnsID>
-			<formatIndex>65</formatIndex>
-			<c>
-				<c>
-					<f>65</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>69</f>
-				</c>
-			</c>
-		</row>
-	</rowsItem>
-	<rowsItem>
-		<index>107</index>
-		<row>
-			<columnsID>8fbccd15-ae8e-4412-b2e6-d61d988a6b65</columnsID>
-			<formatIndex>65</formatIndex>
+			<formatIndex>70</formatIndex>
 			<c>
 				<c>
 					<f>70</f>
@@ -3557,7 +3642,24 @@
 			</c>
 			<c>
 				<c>
-					<f>71</f>
+					<f>74</f>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>107</index>
+		<row>
+			<columnsID>87c7bf55-d87f-424a-a8a9-31cb28ebd471</columnsID>
+			<formatIndex>70</formatIndex>
+			<c>
+				<c>
+					<f>75</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>76</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3569,7 +3671,7 @@
 			</c>
 			<c>
 				<c>
-					<f>72</f>
+					<f>77</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3580,7 +3682,7 @@
 			</c>
 			<c>
 				<c>
-					<f>72</f>
+					<f>77</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3592,7 +3694,7 @@
 			</c>
 			<c>
 				<c>
-					<f>72</f>
+					<f>77</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3604,14 +3706,14 @@
 			</c>
 			<c>
 				<c>
-					<f>73</f>
+					<f>78</f>
 					<parameter>ТекстСрокГодности</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>72</f>
+					<f>77</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3622,7 +3724,7 @@
 			</c>
 			<c>
 				<c>
-					<f>72</f>
+					<f>77</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3634,11 +3736,23 @@
 			</c>
 			<c>
 				<c>
-					<f>72</f>
+					<f>77</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
 							<v8:content>Кол во шт</v8:content>
+						</v8:item>
+					</tl>
+					<detailParameter>ЗаказПокупателя</detailParameter>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>98</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номер партии</v8:content>
 						</v8:item>
 					</tl>
 					<detailParameter>ЗаказПокупателя</detailParameter>
@@ -3649,49 +3763,30 @@
 	<rowsItem>
 		<index>108</index>
 		<row>
-			<columnsID>8fbccd15-ae8e-4412-b2e6-d61d988a6b65</columnsID>
-			<formatIndex>65</formatIndex>
+			<columnsID>87c7bf55-d87f-424a-a8a9-31cb28ebd471</columnsID>
+			<formatIndex>70</formatIndex>
 			<c>
 				<c>
-					<f>74</f>
+					<f>79</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>75</f>
+					<f>80</f>
 					<parameter>Номенклатура</parameter>
 					<detailParameter>НоменклатураСсылка</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>76</f>
+					<f>81</f>
 					<parameter>КоличествоВУпаковке</parameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>76</f>
+					<f>81</f>
 					<parameter>КоличествоУпаковок</parameter>
-					<detailParameter>ЗаказПокупателя</detailParameter>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>77</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>78</f>
-					<parameter>СрокГодности</parameter>
-					<detailParameter>ЗаказПокупателя</detailParameter>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>76</f>
-					<parameter>ВесПоЗаказу</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
@@ -3702,7 +3797,33 @@
 			</c>
 			<c>
 				<c>
-					<f>77</f>
+					<f>83</f>
+					<parameter>СрокГодности</parameter>
+					<detailParameter>ЗаказПокупателя</detailParameter>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>81</f>
+					<parameter>ВесПоЗаказу</parameter>
+					<detailParameter>ЗаказПокупателя</detailParameter>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>87</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>82</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>83</f>
+					<parameter>НомерПартии</parameter>
+					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 		</row>
@@ -3710,21 +3831,21 @@
 	<rowsItem>
 		<index>109</index>
 		<row>
-			<columnsID>8fbccd15-ae8e-4412-b2e6-d61d988a6b65</columnsID>
-			<formatIndex>79</formatIndex>
+			<columnsID>87c7bf55-d87f-424a-a8a9-31cb28ebd471</columnsID>
+			<formatIndex>84</formatIndex>
 			<c>
 				<c>
-					<f>80</f>
+					<f>85</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>81</f>
+					<f>86</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>82</f>
+					<f>87</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3735,36 +3856,36 @@
 			</c>
 			<c>
 				<c>
-					<f>76</f>
+					<f>81</f>
 					<parameter>КоличествоУпаковок</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>83</f>
+					<f>88</f>
 					<parameter>КоличествоПалет</parameter>
 					<detailParameter>ЗаказПокупателя</detailParameter>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>79</f>
+					<f>84</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>92</f>
+					<f>99</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>92</f>
+					<f>99</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>93</f>
+					<f>100</f>
 				</c>
 			</c>
 		</row>
@@ -3772,7 +3893,7 @@
 	<rowsItem>
 		<index>110</index>
 		<row>
-			<formatIndex>39</formatIndex>
+			<formatIndex>44</formatIndex>
 			<c>
 				<c>
 					<f>0</f>
@@ -3812,7 +3933,7 @@
 		</row>
 	</rowsItem>
 	<templateMode>true</templateMode>
-	<defaultFormatIndex>54</defaultFormatIndex>
+	<defaultFormatIndex>58</defaultFormatIndex>
 	<height>111</height>
 	<vgRows>111</vgRows>
 	<merge>
@@ -3901,7 +4022,7 @@
 			<endRow>110</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
-			<columnsID>8fbccd15-ae8e-4412-b2e6-d61d988a6b65</columnsID>
+			<columnsID>87c7bf55-d87f-424a-a8a9-31cb28ebd471</columnsID>
 		</area>
 	</namedItem>
 	<namedItem xsi:type="NamedItemCells">
@@ -3994,7 +4115,7 @@
 			<endRow>108</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
-			<columnsID>8fbccd15-ae8e-4412-b2e6-d61d988a6b65</columnsID>
+			<columnsID>87c7bf55-d87f-424a-a8a9-31cb28ebd471</columnsID>
 		</area>
 	</namedItem>
 	<namedItem xsi:type="NamedItemCells">
@@ -4186,6 +4307,9 @@
 		<width>144</width>
 	</format>
 	<format>
+		<width>85</width>
+	</format>
+	<format>
 		<width>415</width>
 	</format>
 	<format>
@@ -4240,6 +4364,12 @@
 		<width>120</width>
 	</format>
 	<format>
+		<width>103</width>
+	</format>
+	<format>
+		<width>237</width>
+	</format>
+	<format>
 		<fillType>Parameter</fillType>
 	</format>
 	<format>
@@ -4275,6 +4405,14 @@
 		<fillType>Parameter</fillType>
 	</format>
 	<format>
+		<font>0</font>
+		<border>0</border>
+		<width>72</width>
+		<horizontalAlignment>Center</horizontalAlignment>
+		<verticalAlignment>Center</verticalAlignment>
+		<textPlacement>Wrap</textPlacement>
+	</format>
+	<format>
 		<border>0</border>
 		<horizontalAlignment>Right</horizontalAlignment>
 		<textPlacement>Wrap</textPlacement>
@@ -4305,6 +4443,18 @@
 		<horizontalAlignment>Left</horizontalAlignment>
 		<textPlacement>Wrap</textPlacement>
 		<fillType>Parameter</fillType>
+		<format>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>ЧДЦ=3</v8:content>
+			</v8:item>
+		</format>
+	</format>
+	<format>
+		<border>0</border>
+		<width>72</width>
+		<horizontalAlignment>Left</horizontalAlignment>
+		<textPlacement>Wrap</textPlacement>
 		<format>
 			<v8:item>
 				<v8:lang>ru</v8:lang>
@@ -4452,14 +4602,6 @@
 	</format>
 	<format>
 		<font>0</font>
-		<border>0</border>
-		<width>72</width>
-		<horizontalAlignment>Center</horizontalAlignment>
-		<verticalAlignment>Center</verticalAlignment>
-		<textPlacement>Wrap</textPlacement>
-	</format>
-	<format>
-		<font>0</font>
 		<width>101</width>
 		<fillType>Parameter</fillType>
 	</format>
@@ -4499,6 +4641,17 @@
 		<width>72</width>
 		<textPlacement>Wrap</textPlacement>
 		<fillType>Parameter</fillType>
+	</format>
+	<format>
+		<border>0</border>
+		<horizontalAlignment>Right</horizontalAlignment>
+		<textPlacement>Wrap</textPlacement>
+		<format>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>ЧДЦ=3</v8:content>
+			</v8:item>
+		</format>
 	</format>
 	<format>
 		<leftBorder>0</leftBorder>
@@ -4715,6 +4868,15 @@
 		</format>
 	</format>
 	<format>
+		<font>0</font>
+		<border>0</border>
+		<width>72</width>
+		<horizontalAlignment>Center</horizontalAlignment>
+		<verticalAlignment>Center</verticalAlignment>
+		<textPlacement>Wrap</textPlacement>
+		<fillType>Text</fillType>
+	</format>
+	<format>
 		<border>0</border>
 		<width>72</width>
 		<horizontalAlignment>Left</horizontalAlignment>
@@ -4726,6 +4888,15 @@
 				<v8:content>ЧДЦ=2</v8:content>
 			</v8:item>
 		</format>
+	</format>
+	<format>
+		<font>1</font>
+		<border>0</border>
+		<width>72</width>
+		<horizontalAlignment>Center</horizontalAlignment>
+		<verticalAlignment>Center</verticalAlignment>
+		<textPlacement>Wrap</textPlacement>
+		<fillType>Text</fillType>
 	</format>
 	<format>
 		<font>1</font>
